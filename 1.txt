@@ -1,0 +1,13 @@
+Owners:-----
+
+fullName,email,password:
+Devarsh Soni,soni@gmail.com,1234
+
+
+Users:------
+
+fullName,email,password:
+TestUser,test@gmail.com,test,
+Jay,jay@gmail.com,jay
+Rehan,rehan@gmail.com,rehan
+
